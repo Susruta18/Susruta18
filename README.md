@@ -126,6 +126,14 @@ I'm **Susruta Chatterjee** (`@Susruta18`), an engineer building **production AI,
 <br/>
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Susruta18/Susruta18/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Susruta18/Susruta18/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Susruta18/Susruta18/output/github-snake-dark.svg" width="95%" alt="Susruta18 Contribution Snake Animation" />
+  </picture>
+</div>
+
+<div align="center">
   <img src="https://ghchart.rshah.org/10b981/Susruta18" width="95%" alt="Susruta18 Contribution Graph" />
 </div>
 
